@@ -14,7 +14,6 @@ and invite his friends to join the group. In addition to that, media like images
 location can be shared with friends and group.
 
 **Answer**: [UML Class Diagram](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-1/Documentation/ChatApplication.pdf)
-![Image](C:\Users\Aishvwarya\Documents\GitHub\AdvancedSoftwareEngineering\Lab-1\Documentation\ChatApplication.png)
 
 **Question 2**: Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show
 the analytics graph.
