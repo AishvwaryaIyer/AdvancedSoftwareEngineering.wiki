@@ -11,26 +11,30 @@ Login: Create 2 buttons login, register.
  On clicking register button, page needs to transition to register page.
  On clicking login, it navigates to home page.
 
-**Answer**: [Login Page](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login1.png)
+**Answer**: 
+* [Login Page](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login1.png)
 
-[Login page showing missing information](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login.png)
+* [Login page showing missing information](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login.png)
 
 **Question 2**: Register: Should have a form to take basic information from the user.
 
-**Answer**:[Registration](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Registration.png)
+**Answer**:
+* [Registration](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Registration.png)
 
-[Registration page showing missing information](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationMissingInfo.png)
+* [Registration page showing missing information](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationMissingInfo.png)
 
-[Login information incorrect](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginIncorrect.png)
+* [Login information incorrect](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginIncorrect.png)
 
 **Question 3**: Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
 
-**Answer**:[Homepage](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage1.png)
+**Answer**:
+* [Homepage](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage1.png)
 
-[Homepage showing direction and weather](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage2.png)
+* [Homepage showing direction and weather](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage2.png)
 
 **Question 4**:Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint http://www.jslint.com/
 
-**Answer**:[JSLint showing code quality](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint1.png)
+**Answer**:
+* [JSLint showing code quality](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint1.png)
 
-[JSLint](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint2.png)
+* [JSLint](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint2.png)
