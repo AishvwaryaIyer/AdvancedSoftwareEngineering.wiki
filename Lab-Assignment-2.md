@@ -6,5 +6,7 @@
 ***
 
 
-**Question 1**: UML Class diagram for the below scenario:
-Chat application:
+**Question 1**: Create Wireframes and a web application with at least 3 pages:
+Login: Create 2 buttons login, register.
+ On clicking register button, page needs to transition to register page.
+ On clicking login, it navigates to home page.
