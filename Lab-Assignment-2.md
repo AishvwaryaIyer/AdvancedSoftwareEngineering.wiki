@@ -41,6 +41,8 @@ Login: Create 2 buttons login, register.
 
 * [Homepage showing direction and weather](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage2.png)
 
+* [Autocomplete for location](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LocationAutocomplete.png)
+
 **Question 5**:Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint http://www.jslint.com/
 
 **Answer**:
