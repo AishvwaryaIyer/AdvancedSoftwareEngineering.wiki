@@ -7,6 +7,15 @@
 
 
 **Question 1**: Create Wireframes and a web application with at least 3 pages:
+
+**Answer**: 
+* [Login Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginWireframe.png)
+
+* [Registration Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationWireframe.png)
+
+* [Homepage Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/HomeWireframe.png)
+
+**Question 2**: 
 Login: Create 2 buttons login, register.
  On clicking register button, page needs to transition to register page.
  On clicking login, it navigates to home page.
@@ -16,7 +25,7 @@ Login: Create 2 buttons login, register.
 
 * [Login page showing missing information](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login.png)
 
-**Question 2**: Register: Should have a form to take basic information from the user.
+**Question 3**: Register: Should have a form to take basic information from the user.
 
 **Answer**:
 * [Registration](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Registration.png)
@@ -25,14 +34,14 @@ Login: Create 2 buttons login, register.
 
 * [Login information incorrect](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginIncorrect.png)
 
-**Question 3**: Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
+**Question 4**: Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
 
 **Answer**:
 * [Homepage](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage1.png)
 
 * [Homepage showing direction and weather](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage2.png)
 
-**Question 4**:Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint http://www.jslint.com/
+**Question 5**:Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint http://www.jslint.com/
 
 **Answer**:
 * [JSLint showing code quality](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint1.png)
