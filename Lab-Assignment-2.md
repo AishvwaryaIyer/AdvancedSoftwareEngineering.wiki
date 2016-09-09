@@ -9,13 +9,14 @@
 **Question 1**: Create Wireframes and a web application with at least 3 pages:
 
 **Answer**: 
-(https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginWireframe.png)
-![Login Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginWireframe.png)[Login Wireframe]
+![Login Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginWireframe.png)
+[LoginWireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginWireframe.png)
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationWireframe.png)
 [Registration Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationWireframe.png)
 
-* [Homepage Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/HomeWireframe.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/HomeWireframe.png)
+[Homepage Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/HomeWireframe.png)
 
 **Question 2**: 
 Login: Create 2 buttons login, register.
@@ -23,31 +24,38 @@ Login: Create 2 buttons login, register.
  On clicking login, it navigates to home page.
 
 **Answer**: 
-* [Login Page](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login1.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login1.png)
+[Login Page](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login1.png)
 
-* [Login page showing missing information](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login.png)
+[Login page showing missing information](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Login.png)
 
 **Question 3**: Register: Should have a form to take basic information from the user.
 
 **Answer**:
-* [Registration](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Registration.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Registration.png)
+[Registration](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Registration.png)
 
-* [Registration page showing missing information](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationMissingInfo.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationMissingInfo.png)
+[Registration page showing missing information](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationMissingInfo.png)
 
-* [Login information incorrect](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginIncorrect.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginIncorrect.png)
+[Login information incorrect](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginIncorrect.png)
 
 **Question 4**: Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
 
 **Answer**:
-* [Homepage](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage1.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage1.png)
+[Homepage](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage1.png)
 
-* [Homepage showing direction and weather](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage2.png)
-
-* [Autocomplete for location](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LocationAutocomplete.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage2.png)
+[Homepage showing direction and weather](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/Homepage2.png)
 
 **Question 5**:Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint http://www.jslint.com/
 
 **Answer**:
-* [JSLint showing code quality](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint1.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint1.png)
+[JSLint showing code quality](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint1.png)
 
-* [JSLint](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint2.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint2.png)
+[JSLint](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/JSLint2.png)
