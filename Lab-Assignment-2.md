@@ -9,9 +9,11 @@
 **Question 1**: Create Wireframes and a web application with at least 3 pages:
 
 **Answer**: 
-* ![Login Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginWireframe.png)[Login Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginWireframe.png)
+(https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginWireframe.png)
+![Login Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/LoginWireframe.png)[Login Wireframe]
 
-* [Registration Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationWireframe.png)
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationWireframe.png)
+[Registration Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/RegistrationWireframe.png)
 
 * [Homepage Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-2/Documentation/HomeWireframe.png)
 
