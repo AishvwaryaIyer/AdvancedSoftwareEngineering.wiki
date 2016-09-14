@@ -32,6 +32,7 @@ from the following link). One of them should be from the list of knowledge servi
 * The text entered in the text box will be returned as a speech. This is text to speech. 
 * Rate and Pitch of the voice can be changed.
 * We can get the sentiment analysis of the speech using Alchemy API.
+
 ***
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Textinput.PNG)
 [Mahup](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Textinput.PNG)
