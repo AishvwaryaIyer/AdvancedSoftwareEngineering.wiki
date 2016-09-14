@@ -11,7 +11,7 @@ Service from Social Networking Service Providers like (Facebook, Google, LinkedI
 Yahoo, Twitter, Instagram, etc.):
 
 **Answer**: 
-Login with google-plus:Oauth 2.0
+Login with google-plus: Oauth 2.0
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Login.PNG)
 [Login page](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Login.PNG)
 ***
@@ -36,7 +36,7 @@ from the following link). One of them should be from the list of knowledge servi
 ***
 Text entered: I am extremely happy
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Textinput.PNG)
-[Mahup](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Textinput.PNG)
+[Text input](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Textinput.PNG)
 ***
 
 Sentiment analysis positive for 'I am extremely happy'.
