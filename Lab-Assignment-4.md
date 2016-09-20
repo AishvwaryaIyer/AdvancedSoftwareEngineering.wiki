@@ -10,41 +10,32 @@
 The app must have a login page and on successful login it must take the user to the web service interaction page.
 
 **Answer**: 
-Login with google-plus: Oauth 2.0
-
+Launching Android Application.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Launchingapp.PNG)
+[Launching App](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Launchingapp.PNG)
 ***
-Notice the oauth with client ID in the URL.
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Googleplus.PNG)
-[Google-plus login](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Googleplus.PNG)
+Login Screen.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Login.PNG)
+[Login Screen](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Login.PNG)
 ***
-Oauth Login successful.
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Homepage.PNG)
-[Googleplus login success](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Homepage.PNG)
+Login Page - Incorrect Password.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/IncorrectPassword.PNG)
+[Incorrect Password](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/IncorrectPassword.PNG)
 ***
-
-**Question 2**: 
-Create a Mashup application using at least Two Web Services (refer to the web services
-from the following link). One of them should be from the list of knowledge services.
-
-**Answer**: 
-* The text entered in the text box will be returned as a speech. This is text to speech. 
-* Rate and Pitch of the voice can be changed.
-* We can get the sentiment analysis of the speech using Alchemy API.
-
-***
-Text entered: I am extremely happy
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Textinput.PNG)
-[Text input](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Textinput.PNG)
+Main Page- User can enter any ovie name and the android application will give a list of movies with that name.
+On clicking a particular movie, they can get the description of the movie.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/MainActivity.PNG)
+[MainPage](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/MainActivity.PNG)
 ***
 
-Sentiment analysis positive for 'I am extremely happy'.
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Sentimentanalysis.PNG)
-[Sentiment analysis](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Sentimentanalysis.PNG)
+Movie entered is Pk.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/MainActivity1.PNG)
+[Movie](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/MainActivity1.PNG)
 ***
 
-Text entered: I am sad.
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Textinput1.PNG)
-[Another text input](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Textinput1.PNG)
+List of movies with name:Pk.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/MainActivity2.PNG)
+[MovieList](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/MainActivity2.PNG)
 ***
 
 Sentiment analysis negative for 'I am sad'.
