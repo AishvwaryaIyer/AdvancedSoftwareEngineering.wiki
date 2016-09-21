@@ -13,6 +13,7 @@ The app must have a login page and on successful login it must take the user to 
 ##**Screenshots from AVD1 Emulator**
 
 Launching Android Application.
+
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Launchingapp.PNG)
 
 [Launching App](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Launchingapp.PNG)
