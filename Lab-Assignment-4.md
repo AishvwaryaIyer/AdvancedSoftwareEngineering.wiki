@@ -10,6 +10,7 @@
 The app must have a login page and on successful login it must take the user to the web service interaction page.
 
 **Answer**: 
+**Screenshots from AVD1 Emulator**
 Launching Android Application.
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Launchingapp.PNG)
 [Launching App](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Launchingapp.PNG)
@@ -38,34 +39,60 @@ List of movies with name:Pk.
 [MovieList](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/MainActivity2.PNG)
 ***
 
-Sentiment analysis negative for 'I am sad'.
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Sentimentanalysis1.PNG)
-[Sentiment analysis](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/Sentimentanalysis1.PNG)
+Pk movie description.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/DetailActivity.PNG)
+[DetailActivity](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/DetailActivity.PNG)
 ***
 
-**Question 3**: Application should have good UI/UX. Design a good UI using a wireframe tool.
-**Answer**:
-Login Wireframe using Creately.
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/WireframeLogin.PNG)
-[Wireframe Login](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/WireframeLogin.PNG)
+**Screenshots from Android mobile**
+
+Samsung Android Phone detected.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Samsung.PNG)
+[Samsung Phone](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Samsung.PNG)
 ***
 
-Wireframe for text input using Creately.
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/WireframeHomepage1.PNG)
-[Wireframe for text input](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/WireframeHomepage1.PNG)
+Login Screen on Android phone.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180417.png)
+[Login](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180417.png)
 ***
 
-Wireframe for sentiment analysis using Creately.
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/WireframeHomepage2.PNG)
-[Wireframe for sentiment analysis](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/WireframeHomepage2.PNG)
+Incorrect Login.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180458.png)
+[Incorrect Login](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180458.png)
 ***
 
-**Question 4**: Code validation using JSLint
-
-**Answer**:
-JSLint- Code Quality
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/JSLint.PNG)
-[JSLint-Code Quality](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-3/Documentation/JSLint.PNG)
+Login
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180510.png)
+[Login](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180510.png)
 ***
 
+Login success- Homepage.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180518.png)
+[MainPage](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180518.png)
+***
 
+Movie name entered: Pk.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180552.png)
+[Movie](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180552.png)
+***
+
+Description of the movie 'Pk'.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180602.png)
+[MovieDetail](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-180602.png)
+***
+
+Movie entered:Tarzan.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-181422.png)
+[Movie](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-181422.png)
+***
+
+List of movies with name:'Tarzan'.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-181450.png)
+[Tarzan](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-181450.png)
+
+***
+
+Description of the movie 'The Legend of Tarzan'.
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-201027.png)
+[Description](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-4/Documentation/Screenshot_20160920-201027.png)
+***
