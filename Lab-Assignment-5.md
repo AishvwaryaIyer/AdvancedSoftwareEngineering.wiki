@@ -11,7 +11,7 @@
  On clicking “Register” button, user should be navigated to “Registration” page
 
 **Answer**: 
-##*Ionic framework- Login,Registration page and Index page. *
+##Ionic framework- Login,Registration page and Index page. 
 
 Ionic.
 
@@ -63,7 +63,7 @@ list of knowledge services and they should be different from the two
 services you used in your Lab 3 assignment.
 
 **Answer**: 
-##*Ionic framework- Home Page.**
+##*Ionic framework- Home Page.*
 
 Main Page- User needs to enter city and food item. In response, user will get a set of restaurants in that city. 
 
@@ -128,7 +128,7 @@ Sentiment Analysis- UClassify Sentiment Analysis API
 have good UI/UX. Design a good UI using a wireframe tool.
 
 **Answer**: 
-##*Wireframe**
+##*Wireframe*
 
 
 Index Page Wirefarme.
@@ -174,7 +174,7 @@ Wireframe showing sentiment analysis.
 **Question 4**: Write at least 3 unit test cases related to your application.
 
 **Answer**: 
-##*Test Cases**
+##*Test Cases*
 
 Installing KarmaConfigjs.
 
