@@ -13,14 +13,14 @@
 **Answer**: 
 ##Ionic framework- Login,Registration page and Index page. 
 
-Ionic.
+## Ionic.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/ionic1.PNG)
 
 [Ionic](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/ionic1.PNG)
 
 ***
-Build Successful.
+## Build Successful.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/ionic2.PNG)
 
@@ -28,13 +28,14 @@ Build Successful.
 
 ****
 
-Index Page.
+## Index Page.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/splash.png)
 
 [IndexPage](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/splash.png)
 ***
-Login Screen.
+
+## Login Screen.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/login.png)
 
@@ -45,7 +46,7 @@ Login Screen.
 [LoginDeatails](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/filled%20login.png)
 
 ***
-Registration Page.
+## Registration Page.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/Signup.png)
 
@@ -65,7 +66,7 @@ services you used in your Lab 3 assignment.
 **Answer**: 
 ##*Ionic framework- Home Page.*
 
-Main Page- User needs to enter city and food item. In response, user will get a set of restaurants in that city. 
+## Main Page- User needs to enter city and food item. In response, user will get a set of restaurants in that city. 
 
 On clicking any one, user can get sentiment analysis using **UClassify Sentiment analysis API**
 
@@ -75,7 +76,7 @@ On clicking any one, user can get sentiment analysis using **UClassify Sentiment
 
 ***
 
-City- Kansas City, Food Item - Burritos.
+## City- Kansas City, Food Item - Burritos.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/burrito.png)
 
@@ -83,7 +84,7 @@ City- Kansas City, Food Item - Burritos.
 
 ***
 
-List of restaurant that provide burritos.
+## List of restaurant that provide burritos.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/burritolist.png)
 
@@ -91,7 +92,7 @@ List of restaurant that provide burritos.
 
 ***
 
-Sentiment Analysis- UClassify Sentiment Analysis API
+## Sentiment Analysis- UClassify Sentiment Analysis API
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/burritoscore.png)
 
@@ -99,7 +100,7 @@ Sentiment Analysis- UClassify Sentiment Analysis API
 
 ***
 
-City- Chicago, Food Item - Pizza.
+## City- Chicago, Food Item - Pizza.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/pizza.png)
 
@@ -107,7 +108,7 @@ City- Chicago, Food Item - Pizza.
 
 ***
 
-List of restaurant that provide pizza.
+## List of restaurant that provide pizza.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/pizzalist.png)
 
@@ -115,7 +116,7 @@ List of restaurant that provide pizza.
 
 ***
 
-Sentiment Analysis- UClassify Sentiment Analysis API
+## Sentiment Analysis- UClassify Sentiment Analysis API
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/pizzascore.png)
 
@@ -131,14 +132,14 @@ have good UI/UX. Design a good UI using a wireframe tool.
 ##*Wireframe*
 
 
-Index Page Wirefarme.
+## Index Page Wirefarme.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/IndexWireframe.jpg)
 
 [Index Page Wireframe](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/IndexWireframe.jpg)
 ***
 
-Login Page Wirefarme.
+## Login Page Wirefarme.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/LoginWireframe.jpg)
 
@@ -146,7 +147,7 @@ Login Page Wirefarme.
 
 ***
 
-Registration Page Wireframe.
+## Registration Page Wireframe.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/SignupWireframe.jpg)
 
@@ -154,7 +155,7 @@ Registration Page Wireframe.
 
 ***
 
-Homepage Wirefarme
+## Homepage Wireframe
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/HomeWireframe.jpg)
 
@@ -162,7 +163,7 @@ Homepage Wirefarme
 
 ***
 
-Wireframe showing sentiment analysis.
+## Wireframe showing sentiment analysis.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/HomeDetailedWireframe.jpg)
 
@@ -176,7 +177,7 @@ Wireframe showing sentiment analysis.
 **Answer**: 
 ##*Test Cases*
 
-Installing KarmaConfigjs.
+## Installing KarmaConfigjs.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/installing%20karma%20phantomjs.PNG)
 
@@ -184,7 +185,7 @@ Installing KarmaConfigjs.
 
 ***
 
-Karmaconfig.
+## Karmaconfig.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/karmaconfig.PNG)
 
@@ -192,14 +193,14 @@ Karmaconfig.
 
 ***
 
-Jasmine.
+## Jasmine.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/jasmine.PNG)
 
 [Jasmine](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/jasmine.PNG)
 
 ***
-Unit Testing.
+## Unit Testing.
 
 
 **	**Test Case**	                        **   Description**	             **Expected Outcome**   **Result**
