@@ -68,7 +68,7 @@ services you used in your Lab 3 assignment.
 
 ## Main Page- User needs to enter city and food item. In response, user will get a set of restaurants in that city. 
 
-On clicking any one, user can get sentiment analysis using **UClassify Sentiment analysis API**
+## On clicking any one, user can get sentiment analysis using **UClassify Sentiment analysis API**
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-5/Documentation/home.png)
 
