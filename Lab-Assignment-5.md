@@ -202,7 +202,6 @@ have good UI/UX. Design a good UI using a wireframe tool.
 ***
 ## Unit Testing.
 
-
 **	**Test Case**	                        **   Description**	             **Expected Outcome**   **Result**
 1.	Successful User Authentication-> The user should login with username and password->  Successful Login.->  Pass
 
