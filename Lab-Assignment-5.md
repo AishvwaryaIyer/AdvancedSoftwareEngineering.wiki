@@ -11,7 +11,7 @@
  On clicking “Register” button, user should be navigated to “Registration” page
 
 **Answer**: 
-##*Ionic framework- Login,Registration page and Index page.**
+##*Ionic framework- Login,Registration page and Index page. *
 
 Ionic.
 
