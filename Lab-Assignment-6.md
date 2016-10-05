@@ -55,7 +55,7 @@ After Signup, show an Activity named “Home” which has a Map with Custom Mark
 
 ***
 
-## Selected Photo.
+## Clicking photo from camera.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/photo.png)
 
