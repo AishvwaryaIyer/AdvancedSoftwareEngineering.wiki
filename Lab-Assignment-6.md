@@ -63,7 +63,7 @@ After Signup, show an Activity named “Home” which has a Map with Custom Mark
 
 ***
 
-## Photo Selected
+## Selected photo on SignUp page
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/SelectedPhoto.png)
 
