@@ -53,6 +53,10 @@ After Signup, show an Activity named “Home” which has a Map with Custom Mark
 
 [Select Photo](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/SelectPhoto.png)
 
+***
+
+## Selected Photo.
+
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/photo.png)
 
 [Photo](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/photo.png)
