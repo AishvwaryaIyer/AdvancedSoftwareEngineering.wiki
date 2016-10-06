@@ -47,6 +47,8 @@ After Signup, show an Activity named “Home” which has a Map with Custom Mark
 [Filled SignUp](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/FilledRegister.png)
 
 ***
+## Select from Camera. 
+
 ## Pick from gallery or camera.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/SelectPhoto.png)
@@ -84,6 +86,45 @@ After Signup, show an Activity named “Home” which has a Map with Custom Mark
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/Map2.png)
 
 [Map2](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/Map2.png)
+
+***
+
+## Select from Gallery. 
+
+## Pick from gallery or camera.
+
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/GallerySelect.png)
+
+[Selecting Gallery](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/GallerySelect.png)
+
+***
+
+## Gallery.
+
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/Gallery.png)
+
+[Gallery](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/Gallery.png)
+
+***
+
+## Photo selected from gallery visible in SignUp page
+
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/GalleryPhotoSelected.png)
+
+[SelectedPhoto](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/GalleryPhotoSelected.png)
+
+***
+
+## Photo selected from gallery visible on the map.
+
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/GalleryMap1.png)
+
+[Gallery-Map](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/GalleryMap1.png)
+
+***
+![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/GalleryMap2.png)
+
+[gallery-map1](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-6/Documentation/GalleryMap2.png)
 
 ***
 
