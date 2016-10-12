@@ -7,6 +7,7 @@
 
 
 **Question 1**: Use at least one cordova plugin.
+
 **Answer**: 
 
 ## Cordova Plugin- Cordova Plugin Splash Screen.
