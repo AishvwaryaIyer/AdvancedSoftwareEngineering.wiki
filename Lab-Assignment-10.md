@@ -108,6 +108,8 @@ Use this REST services and create Web Application which should have following fe
 
 ## Environment ID: e-zhdrmgeehc, URL: aselab10.juxgazmdpi.us-west-2.elasticbeanstalk.com
 
+## URL:  https://us-west-2.console.aws.amazon.com/elasticbeanstalk/home?region=us-west-2#/environment/dashboard?applicationName=ASELab10&environmentId=e-zhdrmgeehc
+
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-10/Documentation/AWS.PNG)
 
 [Amazon Web Service](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-10/Documentation/AWS.PNG)
