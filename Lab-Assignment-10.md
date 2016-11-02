@@ -91,14 +91,6 @@ Use this REST services and create Web Application which should have following fe
 
 ****
 
-## Successful Deletion.
-
-![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-10/Documentation/delete2.PNG)
-
-[Delete Success](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-10/Documentation/delete2.PNG)
-
-***
-
 ## User information now shows the updated list.
 
 ![](https://github.com/AishvwaryaIyer/AdvancedSoftwareEngineering/blob/master/Lab-10/Documentation/update3.PNG)
